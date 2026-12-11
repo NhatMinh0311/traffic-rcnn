@@ -1,0 +1,28 @@
+# Trong so: 1,1 GB moi file
+*.pt
+*.pth
+
+# Du lieu va ket qua chay: de tren Drive, khong vao git
+runs/
+data/
+data_*/
+dv2_*/
+dataset_*/
+_src_hust*/
+*.npz
+!results/**/*.npz
+
+# Anh va video: quay sinh vien trong truong, giu ngoai repo
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+
+*.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# log cua lo da chay thi giu lai, no la bang ghi tham so that
+!results/*.log

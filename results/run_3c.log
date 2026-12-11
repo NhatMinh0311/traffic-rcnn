@@ -1,0 +1,437 @@
+ngan sach 5h -> khong nhan run moi sau 20:57
+
+===== 2026-12-11 15:57:39  v2_ft_3c_all_person -> tao checkpoint mam (doi dau ra sang 3 lop)
+runs/p_faster_s8_all/model.pt -> dv2_3c_all (3 lop: ['person', 'motorbike', 'bicycle'])
+  giu 36 tensor
+  khoi tao lai: det.cls_score.weight (2, 4096) -> (4, 4096)
+  khoi tao lai: det.cls_score.bias (2,) -> (4,)
+  khoi tao lai: det.bbox_pred.weight (8, 4096) -> (16, 4096)
+  khoi tao lai: det.bbox_pred.bias (8,) -> (16,)
+  ghi runs/v2_ft_3c_all_person/model.pt  (it=40000, bo opt)
+
+===== 2026-12-11 15:57:43  v2_ft_3c_all_person -> train
+khong co proposals_val_meta.json -> lay 155 id tu splits.json['val']. Chi so sanh duoc voi run khac cung cham tren dung tap nay.
+nap runs/v2_ft_3c_all_person/model.pt: da chay 40000/46000 iter
+AUGMENT bat: scales=480,576,672,800 hsv=0.015,0.7,0.4 translate=0.1 flip=0.5
+[faster-rcnn vgg16 stride 8] 700 anh train, KHONG dung proposal ngoai
+anchor: 7x3 = 21 loai/vi tri
+=== Huan luyen gop chung, 4 thanh phan mat mat (46000 iter) ===
+  iter 40250/46000  rpn[cls 0.093 reg 0.140] roi[cls 0.557 reg 0.420]  acc 0.798  prop 1955  lr 1.0e-03  248 ms/iter  con 24 phut
+  iter 40500/46000  rpn[cls 0.065 reg 0.123] roi[cls 0.459 reg 0.337]  acc 0.827  prop 1951  lr 1.0e-03  248 ms/iter  con 23 phut
+  iter 40750/46000  rpn[cls 0.057 reg 0.116] roi[cls 0.438 reg 0.312]  acc 0.835  prop 1924  lr 1.0e-03  248 ms/iter  con 22 phut
+  iter 41000/46000  rpn[cls 0.055 reg 0.111] roi[cls 0.418 reg 0.304]  acc 0.840  prop 1952  lr 1.0e-03  248 ms/iter  con 21 phut
+  iter 41250/46000  rpn[cls 0.053 reg 0.110] roi[cls 0.428 reg 0.304]  acc 0.836  prop 1920  lr 1.0e-03  261 ms/iter  con 21 phut
+  iter 41500/46000  rpn[cls 0.051 reg 0.110] roi[cls 0.422 reg 0.297]  acc 0.838  prop 1918  lr 1.0e-03  259 ms/iter  con 19 phut
+  iter 41750/46000  rpn[cls 0.045 reg 0.102] roi[cls 0.392 reg 0.287]  acc 0.845  prop 1906  lr 1.0e-03  259 ms/iter  con 18 phut
+  iter 42000/46000  rpn[cls 0.048 reg 0.106] roi[cls 0.416 reg 0.294]  acc 0.841  prop 1889  lr 1.0e-03  259 ms/iter  con 17 phut
+  iter 42250/46000  rpn[cls 0.043 reg 0.101] roi[cls 0.398 reg 0.288]  acc 0.846  prop 1915  lr 1.0e-03  263 ms/iter  con 16 phut
+  iter 42500/46000  rpn[cls 0.041 reg 0.099] roi[cls 0.391 reg 0.281]  acc 0.847  prop 1906  lr 1.0e-03  262 ms/iter  con 15 phut
+  iter 42750/46000  rpn[cls 0.044 reg 0.101] roi[cls 0.398 reg 0.286]  acc 0.846  prop 1878  lr 1.0e-03  261 ms/iter  con 14 phut
+  iter 43000/46000  rpn[cls 0.042 reg 0.098] roi[cls 0.385 reg 0.273]  acc 0.849  prop 1884  lr 1.0e-03  261 ms/iter  con 13 phut
+  iter 43250/46000  rpn[cls 0.040 reg 0.096] roi[cls 0.389 reg 0.279]  acc 0.847  prop 1914  lr 1.0e-03  264 ms/iter  con 12 phut
+  iter 43500/46000  rpn[cls 0.038 reg 0.094] roi[cls 0.382 reg 0.273]  acc 0.850  prop 1910  lr 1.0e-03  263 ms/iter  con 11 phut
+  iter 43750/46000  rpn[cls 0.042 reg 0.094] roi[cls 0.384 reg 0.272]  acc 0.850  prop 1868  lr 1.0e-03  262 ms/iter  con 10 phut
+  iter 44000/46000  rpn[cls 0.040 reg 0.091] roi[cls 0.374 reg 0.266]  acc 0.852  prop 1874  lr 1.0e-03  262 ms/iter  con 9 phut
+  iter 44250/46000  rpn[cls 0.039 reg 0.091] roi[cls 0.368 reg 0.258]  acc 0.855  prop 1886  lr 1.0e-03  264 ms/iter  con 8 phut
+  iter 44500/46000  rpn[cls 0.036 reg 0.091] roi[cls 0.367 reg 0.266]  acc 0.856  prop 1891  lr 1.0e-03  263 ms/iter  con 7 phut
+  iter 44750/46000  rpn[cls 0.038 reg 0.084] roi[cls 0.367 reg 0.254]  acc 0.856  prop 1880  lr 1.0e-04  263 ms/iter  con 5 phut
+  iter 45000/46000  rpn[cls 0.033 reg 0.081] roi[cls 0.353 reg 0.254]  acc 0.859  prop 1890  lr 1.0e-04  263 ms/iter  con 4 phut
+  iter 45250/46000  rpn[cls 0.034 reg 0.082] roi[cls 0.367 reg 0.259]  acc 0.853  prop 1874  lr 1.0e-04  264 ms/iter  con 3 phut
+  iter 45500/46000  rpn[cls 0.035 reg 0.084] roi[cls 0.364 reg 0.257]  acc 0.859  prop 1878  lr 1.0e-04  264 ms/iter  con 2 phut
+  iter 45750/46000  rpn[cls 0.033 reg 0.082] roi[cls 0.355 reg 0.250]  acc 0.858  prop 1872  lr 1.0e-04  263 ms/iter  con 1 phut
+  iter 46000/46000  rpn[cls 0.035 reg 0.082] roi[cls 0.359 reg 0.248]  acc 0.857  prop 1857  lr 1.0e-04  263 ms/iter  con 0 phut
+=== Recall cua proposal RPN tren val ===
+  300 proposal/anh  recall@0.5 = 0.8787  recall@0.7 = 0.6115   (Selective Search: 11647 proposal/anh, recall@0.5 = 0.9021)
+=== Danh gia tren val ===
+  eval 50/155  70 ms/anh
+  eval 100/155  70 ms/anh
+  eval 150/155  70 ms/anh
+  eval 155/155  71 ms/anh
+
+mAP@0.5 = 0.5704   (71 ms/anh, 300 proposal/anh)
+  AP person     0.7573
+  AP motorbike  0.6457
+  AP bicycle    0.3083
+mAP@0.75 = 0.2163   <- ghi tu dong, dung de khuyen nghi mo hinh chi bang mAP@0.5
+luu vao runs/v2_ft_3c_all_person
+
+===== 2026-12-11 16:24:38  v2_ft_3c_all_person -> test
+khong co proposals_test_meta.json -> lay 320 id tu splits.json['test']. Chi so sanh duoc voi run khac cung cham tren dung tap nay.
+nap model tu runs/v2_ft_3c_all_person/model.pt
+=== Recall cua proposal RPN tren test ===
+  300 proposal/anh  recall@0.5 = 0.9268  recall@0.7 = 0.7049   (Selective Search: 11647 proposal/anh, recall@0.5 = 0.9021)
+=== Danh gia tren test ===
+  eval 50/320  70 ms/anh
+  eval 100/320  70 ms/anh
+  eval 150/320  70 ms/anh
+  eval 200/320  70 ms/anh
+  eval 250/320  70 ms/anh
+  eval 300/320  70 ms/anh
+  eval 320/320  70 ms/anh
+
+mAP@0.5 = 0.5646   (70 ms/anh, 300 proposal/anh)
+  AP person     0.7660
+  AP motorbike  0.7521
+  AP bicycle    0.1756
+mAP@0.75 = 0.2108   <- ghi tu dong, dung de khuyen nghi mo hinh chi bang mAP@0.5
+luu vao runs/v2_ft_3c_all_person
+
+===== 2026-12-11 16:25:15  v2_ft_3c_all_veh -> tao checkpoint mam (doi dau ra sang 3 lop)
+runs/fasterrcnn_vgg16_s8_all/model.pt -> dv2_3c_all (3 lop: ['person', 'motorbike', 'bicycle'])
+  giu 36 tensor
+  khoi tao lai: det.cls_score.weight (5, 4096) -> (4, 4096)
+  khoi tao lai: det.cls_score.bias (5,) -> (4,)
+  khoi tao lai: det.bbox_pred.weight (20, 4096) -> (16, 4096)
+  khoi tao lai: det.bbox_pred.bias (20,) -> (16,)
+  ghi runs/v2_ft_3c_all_veh/model.pt  (it=40000, bo opt)
+
+===== 2026-12-11 16:25:20  v2_ft_3c_all_veh -> train
+khong co proposals_val_meta.json -> lay 155 id tu splits.json['val']. Chi so sanh duoc voi run khac cung cham tren dung tap nay.
+nap runs/v2_ft_3c_all_veh/model.pt: da chay 40000/46000 iter
+AUGMENT bat: scales=480,576,672,800 hsv=0.015,0.7,0.4 translate=0.1 flip=0.5
+[faster-rcnn vgg16 stride 8] 700 anh train, KHONG dung proposal ngoai
+anchor: 7x3 = 21 loai/vi tri
+=== Huan luyen gop chung, 4 thanh phan mat mat (46000 iter) ===
+  iter 40250/46000  rpn[cls 0.101 reg 0.145] roi[cls 0.598 reg 0.435]  acc 0.776  prop 1929  lr 1.0e-03  251 ms/iter  con 24 phut
+  iter 40500/46000  rpn[cls 0.063 reg 0.123] roi[cls 0.491 reg 0.347]  acc 0.811  prop 1939  lr 1.0e-03  250 ms/iter  con 23 phut
+  iter 40750/46000  rpn[cls 0.057 reg 0.117] roi[cls 0.457 reg 0.328]  acc 0.825  prop 1919  lr 1.0e-03  249 ms/iter  con 22 phut
+  iter 41000/46000  rpn[cls 0.051 reg 0.111] roi[cls 0.436 reg 0.309]  acc 0.831  prop 1936  lr 1.0e-03  249 ms/iter  con 21 phut
+  iter 41250/46000  rpn[cls 0.050 reg 0.110] roi[cls 0.435 reg 0.313]  acc 0.833  prop 1914  lr 1.0e-03  255 ms/iter  con 20 phut
+  iter 41500/46000  rpn[cls 0.047 reg 0.109] roi[cls 0.431 reg 0.308]  acc 0.833  prop 1910  lr 1.0e-03  255 ms/iter  con 19 phut
+  iter 41750/46000  rpn[cls 0.042 reg 0.101] roi[cls 0.404 reg 0.297]  acc 0.841  prop 1897  lr 1.0e-03  255 ms/iter  con 18 phut
+  iter 42000/46000  rpn[cls 0.045 reg 0.104] roi[cls 0.427 reg 0.299]  acc 0.830  prop 1884  lr 1.0e-03  255 ms/iter  con 17 phut
+  iter 42250/46000  rpn[cls 0.041 reg 0.099] roi[cls 0.402 reg 0.289]  acc 0.841  prop 1905  lr 1.0e-03  258 ms/iter  con 16 phut
+  iter 42500/46000  rpn[cls 0.040 reg 0.097] roi[cls 0.391 reg 0.280]  acc 0.841  prop 1895  lr 1.0e-03  257 ms/iter  con 15 phut
+  iter 42750/46000  rpn[cls 0.043 reg 0.100] roi[cls 0.411 reg 0.284]  acc 0.837  prop 1859  lr 1.0e-03  257 ms/iter  con 14 phut
+  iter 43000/46000  rpn[cls 0.041 reg 0.097] roi[cls 0.383 reg 0.279]  acc 0.848  prop 1869  lr 1.0e-03  257 ms/iter  con 13 phut
+  iter 43250/46000  rpn[cls 0.039 reg 0.093] roi[cls 0.392 reg 0.276]  acc 0.846  prop 1911  lr 1.0e-03  261 ms/iter  con 12 phut
+  iter 43500/46000  rpn[cls 0.035 reg 0.091] roi[cls 0.382 reg 0.280]  acc 0.846  prop 1904  lr 1.0e-03  259 ms/iter  con 11 phut
+  iter 43750/46000  rpn[cls 0.039 reg 0.093] roi[cls 0.391 reg 0.271]  acc 0.844  prop 1861  lr 1.0e-03  259 ms/iter  con 10 phut
+  iter 44000/46000  rpn[cls 0.037 reg 0.090] roi[cls 0.376 reg 0.266]  acc 0.848  prop 1870  lr 1.0e-03  259 ms/iter  con 9 phut
+  iter 44250/46000  rpn[cls 0.036 reg 0.090] roi[cls 0.374 reg 0.267]  acc 0.852  prop 1879  lr 1.0e-03  261 ms/iter  con 8 phut
+  iter 44500/46000  rpn[cls 0.034 reg 0.090] roi[cls 0.377 reg 0.269]  acc 0.849  prop 1883  lr 1.0e-03  260 ms/iter  con 7 phut
+  iter 44750/46000  rpn[cls 0.035 reg 0.085] roi[cls 0.373 reg 0.262]  acc 0.852  prop 1863  lr 1.0e-04  260 ms/iter  con 5 phut
+  iter 45000/46000  rpn[cls 0.032 reg 0.080] roi[cls 0.359 reg 0.249]  acc 0.857  prop 1884  lr 1.0e-04  260 ms/iter  con 4 phut
+  iter 45250/46000  rpn[cls 0.033 reg 0.081] roi[cls 0.365 reg 0.256]  acc 0.853  prop 1866  lr 1.0e-04  261 ms/iter  con 3 phut
+  iter 45500/46000  rpn[cls 0.031 reg 0.083] roi[cls 0.365 reg 0.257]  acc 0.854  prop 1867  lr 1.0e-04  260 ms/iter  con 2 phut
+  iter 45750/46000  rpn[cls 0.034 reg 0.081] roi[cls 0.358 reg 0.251]  acc 0.856  prop 1864  lr 1.0e-04  260 ms/iter  con 1 phut
+  iter 46000/46000  rpn[cls 0.032 reg 0.081] roi[cls 0.361 reg 0.258]  acc 0.855  prop 1853  lr 1.0e-04  260 ms/iter  con 0 phut
+=== Recall cua proposal RPN tren val ===
+  300 proposal/anh  recall@0.5 = 0.8720  recall@0.7 = 0.6176   (Selective Search: 11647 proposal/anh, recall@0.5 = 0.9021)
+=== Danh gia tren val ===
+  eval 50/155  69 ms/anh
+  eval 100/155  69 ms/anh
+  eval 150/155  69 ms/anh
+  eval 155/155  69 ms/anh
+
+mAP@0.5 = 0.5881   (69 ms/anh, 300 proposal/anh)
+  AP person     0.7467
+  AP motorbike  0.6708
+  AP bicycle    0.3468
+mAP@0.75 = 0.2169   <- ghi tu dong, dung de khuyen nghi mo hinh chi bang mAP@0.5
+luu vao runs/v2_ft_3c_all_veh
+
+===== 2026-12-11 16:52:03  v2_ft_3c_all_veh -> test
+khong co proposals_test_meta.json -> lay 320 id tu splits.json['test']. Chi so sanh duoc voi run khac cung cham tren dung tap nay.
+nap model tu runs/v2_ft_3c_all_veh/model.pt
+=== Recall cua proposal RPN tren test ===
+  300 proposal/anh  recall@0.5 = 0.9251  recall@0.7 = 0.7084   (Selective Search: 11647 proposal/anh, recall@0.5 = 0.9021)
+=== Danh gia tren test ===
+  eval 50/320  69 ms/anh
+  eval 100/320  69 ms/anh
+  eval 150/320  69 ms/anh
+  eval 200/320  70 ms/anh
+  eval 250/320  70 ms/anh
+  eval 300/320  69 ms/anh
+  eval 320/320  69 ms/anh
+
+mAP@0.5 = 0.5853   (69 ms/anh, 300 proposal/anh)
+  AP person     0.7580
+  AP motorbike  0.7732
+  AP bicycle    0.2246
+mAP@0.75 = 0.2194   <- ghi tu dong, dung de khuyen nghi mo hinh chi bang mAP@0.5
+luu vao runs/v2_ft_3c_all_veh
+
+===== 2026-12-11 16:52:39  2 nap lai proposal cu cho dv2_3c_all
+cache cu: 685 anh
+train: 479/700 anh lay tu cache, con 221 anh phai sinh moi
+val: 85/155 anh lay tu cache, con 70 anh phai sinh moi
+test: 120/320 anh lay tu cache, con 200 anh phai sinh moi
+
+===== 2026-12-11 16:52:40  2 Selective Search train
+da co 479 anh trong cache, con 221 anh
+  25/221  3.69 s/anh (wall)  con 12.1 phut
+  50/221  3.46 s/anh (wall)  con 9.9 phut
+  75/221  3.42 s/anh (wall)  con 8.3 phut
+  100/221  3.42 s/anh (wall)  con 6.9 phut
+  125/221  3.17 s/anh (wall)  con 5.1 phut
+  150/221  3.20 s/anh (wall)  con 3.8 phut
+  175/221  3.24 s/anh (wall)  con 2.5 phut
+  200/221  3.24 s/anh (wall)  con 1.1 phut
+  221/221  3.15 s/anh (wall)  con 0.0 phut
+
+split=train  700 anh  trung binh 6723 proposal/anh (min 2278, max 12000)
+  recall@IoU0.5 = 27913/29715 = 0.9394   <-- tran tren cua mAP
+  recall@IoU0.7 = 14450/29715 = 0.4863   <-- tran tren cua mAP
+
+===== 2026-12-11 17:04:24  2 Selective Search val
+da co 85 anh trong cache, con 70 anh
+  25/70  3.97 s/anh (wall)  con 3.0 phut
+  50/70  3.81 s/anh (wall)  con 1.3 phut
+  70/70  3.38 s/anh (wall)  con 0.0 phut
+
+split=val  155 anh  trung binh 7879 proposal/anh (min 2280, max 12000)
+  recall@IoU0.5 = 8812/9528 = 0.9249   <-- tran tren cua mAP
+  recall@IoU0.7 = 4172/9528 = 0.4379   <-- tran tren cua mAP
+
+===== 2026-12-11 17:08:23  2 Selective Search test
+da co 120 anh trong cache, con 200 anh
+  25/200  3.80 s/anh (wall)  con 11.1 phut
+  50/200  3.74 s/anh (wall)  con 9.4 phut
+  75/200  3.69 s/anh (wall)  con 7.7 phut
+  100/200  3.61 s/anh (wall)  con 6.0 phut
+  125/200  3.40 s/anh (wall)  con 4.2 phut
+  150/200  3.39 s/anh (wall)  con 2.8 phut
+  175/200  3.38 s/anh (wall)  con 1.4 phut
+  200/200  3.25 s/anh (wall)  con 0.0 phut
+
+split=test  320 anh  trung binh 6968 proposal/anh (min 4118, max 12000)
+  recall@IoU0.5 = 12234/13157 = 0.9298   <-- tran tren cua mAP
+  recall@IoU0.7 = 5751/13157 = 0.4371   <-- tran tren cua mAP
+
+===== 2026-12-11 17:19:17  3 Fast R-CNN 3 lop tu dau
+[fast-rcnn vgg16] dung nhan cho 700 anh train...
+  700 anh co foreground; 382 RoI fg/anh
+=== Huan luyen 1 giai doan, mat mat da nhiem vu (6000 iter) ===
+  iter 200/6000  loss 1.1618 (cls 0.6680 loc 0.4939)  acc 0.7468  lr 1.0e-03  292 ms/iter  con 28 phut
+  iter 400/6000  loss 1.0008 (cls 0.5289 loc 0.4718)  acc 0.7939  lr 1.0e-03  291 ms/iter  con 27 phut
+  iter 600/6000  loss 0.9023 (cls 0.4614 loc 0.4409)  acc 0.8164  lr 1.0e-03  291 ms/iter  con 26 phut
+  iter 800/6000  loss 0.8518 (cls 0.4268 loc 0.4250)  acc 0.8266  lr 1.0e-03  291 ms/iter  con 25 phut
+  iter 1000/6000  loss 0.8199 (cls 0.4086 loc 0.4113)  acc 0.8360  lr 1.0e-03  291 ms/iter  con 24 phut
+  iter 1200/6000  loss 0.7678 (cls 0.3748 loc 0.3930)  acc 0.8494  lr 1.0e-03  291 ms/iter  con 23 phut
+  iter 1400/6000  loss 0.7681 (cls 0.3743 loc 0.3938)  acc 0.8466  lr 1.0e-03  291 ms/iter  con 22 phut
+  iter 1600/6000  loss 0.7118 (cls 0.3382 loc 0.3736)  acc 0.8595  lr 1.0e-03  292 ms/iter  con 21 phut
+  iter 1800/6000  loss 0.7002 (cls 0.3341 loc 0.3661)  acc 0.8625  lr 1.0e-03  292 ms/iter  con 20 phut
+  iter 2000/6000  loss 0.6691 (cls 0.3143 loc 0.3548)  acc 0.8689  lr 1.0e-03  292 ms/iter  con 19 phut
+  iter 2200/6000  loss 0.6587 (cls 0.3071 loc 0.3516)  acc 0.8723  lr 1.0e-03  292 ms/iter  con 19 phut
+  iter 2400/6000  loss 0.6375 (cls 0.2959 loc 0.3416)  acc 0.8784  lr 1.0e-03  292 ms/iter  con 18 phut
+  iter 2600/6000  loss 0.6071 (cls 0.2775 loc 0.3297)  acc 0.8856  lr 1.0e-03  292 ms/iter  con 17 phut
+  iter 2800/6000  loss 0.5999 (cls 0.2715 loc 0.3284)  acc 0.8885  lr 1.0e-03  292 ms/iter  con 16 phut
+  iter 3000/6000  loss 0.5684 (cls 0.2508 loc 0.3176)  acc 0.8944  lr 1.0e-03  292 ms/iter  con 15 phut
+  iter 3200/6000  loss 0.5476 (cls 0.2379 loc 0.3097)  acc 0.9011  lr 1.0e-03  292 ms/iter  con 14 phut
+  iter 3400/6000  loss 0.5290 (cls 0.2230 loc 0.3061)  acc 0.9082  lr 1.0e-03  292 ms/iter  con 13 phut
+  iter 3600/6000  loss 0.5161 (cls 0.2214 loc 0.2946)  acc 0.9075  lr 1.0e-03  293 ms/iter  con 12 phut
+  iter 3800/6000  loss 0.4969 (cls 0.2060 loc 0.2909)  acc 0.9152  lr 1.0e-03  293 ms/iter  con 11 phut
+  iter 4000/6000  loss 0.4711 (cls 0.1915 loc 0.2796)  acc 0.9207  lr 1.0e-03  293 ms/iter  con 10 phut
+  iter 4200/6000  loss 0.4697 (cls 0.1839 loc 0.2859)  acc 0.9254  lr 1.0e-03  296 ms/iter  con 9 phut
+  iter 4400/6000  loss 0.4300 (cls 0.1617 loc 0.2683)  acc 0.9343  lr 1.0e-03  296 ms/iter  con 8 phut
+  iter 4600/6000  loss 0.4278 (cls 0.1603 loc 0.2675)  acc 0.9362  lr 1.0e-04  296 ms/iter  con 7 phut
+  iter 4800/6000  loss 0.3759 (cls 0.1277 loc 0.2482)  acc 0.9504  lr 1.0e-04  296 ms/iter  con 6 phut
+  iter 5000/6000  loss 0.3625 (cls 0.1218 loc 0.2407)  acc 0.9523  lr 1.0e-04  296 ms/iter  con 5 phut
+  iter 5200/6000  loss 0.3588 (cls 0.1191 loc 0.2397)  acc 0.9538  lr 1.0e-04  296 ms/iter  con 4 phut
+  iter 5400/6000  loss 0.3543 (cls 0.1165 loc 0.2378)  acc 0.9538  lr 1.0e-04  295 ms/iter  con 3 phut
+  iter 5600/6000  loss 0.3531 (cls 0.1140 loc 0.2392)  acc 0.9565  lr 1.0e-04  295 ms/iter  con 2 phut
+  iter 5800/6000  loss 0.3437 (cls 0.1079 loc 0.2358)  acc 0.9583  lr 1.0e-04  295 ms/iter  con 1 phut
+  iter 6000/6000  loss 0.3544 (cls 0.1146 loc 0.2398)  acc 0.9555  lr 1.0e-04  295 ms/iter  con 0 phut
+=== Danh gia tren val ===
+  eval 50/155  207 ms/anh
+  eval 100/155  237 ms/anh
+  eval 150/155  228 ms/anh
+  eval 155/155  224 ms/anh
+
+mAP@0.5 = 0.2695   (224 ms/anh)
+  AP person     0.2835
+  AP motorbike  0.3141
+  AP bicycle    0.2109
+luu vao runs/v2_fast_3c_all
+
+===== 2026-12-11 17:49:56  3 Fast R-CNN 3 lop -> test
+nap model tu runs/v2_fast_3c_all/model.pt
+=== Danh gia tren test ===
+  eval 50/320  285 ms/anh
+  eval 100/320  262 ms/anh
+  eval 150/320  236 ms/anh
+  eval 200/320  220 ms/anh
+  eval 250/320  210 ms/anh
+  eval 300/320  204 ms/anh
+  eval 320/320  204 ms/anh
+
+mAP@0.5 = 0.2596   (204 ms/anh)
+  AP person     0.3074
+  AP motorbike  0.4246
+  AP bicycle    0.0469
+luu vao runs/v2_fast_3c_all
+
+===== 2026-12-11 17:51:08  4 R-CNN AlexNet 3 lop tu dau
+[alexnet] train 700 anh, 6723 proposal/anh
+gan nhan proposal...
+  237843 proposal foreground (IoU>=0.5), 3954445 background (IoU<0.3)
+=== GD1: tinh chinh CNN bang softmax ===
+  GD1 epoch 1/8  loss 0.2835  acc 0.8931  41s
+  GD1 epoch 2/8  loss 0.2076  acc 0.9222  40s
+  GD1 epoch 3/8  loss 0.1898  acc 0.9287  40s
+  GD1 epoch 4/8  loss 0.1790  acc 0.9315  40s
+  GD1 epoch 5/8  loss 0.1702  acc 0.9351  40s
+  GD1 epoch 6/8  loss 0.1624  acc 0.9388  40s
+  GD1 epoch 7/8  loss 0.1623  acc 0.9390  40s
+  GD1 epoch 8/8  loss 0.1579  acc 0.9398  40s
+=== GD2: trich dac trung fc7 ===
+  GD2 100/700 anh  0.13 s/anh  con 1.3 phut | pos 4890 neg 20000
+  GD2 200/700 anh  0.13 s/anh  con 1.1 phut | pos 10507 neg 40000
+  GD2 300/700 anh  0.13 s/anh  con 0.9 phut | pos 14738 neg 60000
+  GD2 400/700 anh  0.13 s/anh  con 0.7 phut | pos 22019 neg 80000
+  GD2 500/700 anh  0.13 s/anh  con 0.4 phut | pos 23349 neg 100000
+  GD2 600/700 anh  0.13 s/anh  con 0.2 phut | pos 26224 neg 120000
+  GD2 700/700 anh  0.13 s/anh  con 0.0 phut | pos 29715 neg 140000
+  pos (29715, 4096)  neg (140000, 4096)  reg (42981, 4096)
+=== GD3: SVM tuyen tinh rieng tung lop ===
+    SVM epoch 5/30 loss 0.1006 | margin pos -0.29 neg -1.22 | pos>neg 0.914
+    SVM epoch 10/30 loss 0.0908 | margin pos -0.03 neg -1.14 | pos>neg 0.966
+    SVM epoch 15/30 loss 0.0889 | margin pos +0.02 neg -1.09 | pos>neg 0.965
+    SVM epoch 20/30 loss 0.0884 | margin pos +0.04 neg -1.07 | pos>neg 0.964
+    SVM epoch 25/30 loss 0.0884 | margin pos +0.05 neg -1.06 | pos>neg 0.964
+    SVM epoch 30/30 loss 0.0882 | margin pos +0.05 neg -1.06 | pos>neg 0.963
+  hard negative mining tren 200 anh...
+  GD3-hard 50/200  2.39 s/anh  hard neg 36418
+  GD3-hard 100/200  2.47 s/anh  hard neg 68998
+  GD3-hard 150/200  2.77 s/anh  hard neg 117231
+  GD3-hard 200/200  2.97 s/anh  hard neg 174273
+  thu duoc 174273 hard negative -> huan luyen lai SVM
+    SVM epoch 5/30 loss 0.1004 | margin pos -0.31 neg -1.14 | pos>neg 0.955
+    SVM epoch 10/30 loss 0.0978 | margin pos -0.22 neg -1.05 | pos>neg 0.919
+    SVM epoch 15/30 loss 0.0975 | margin pos -0.21 neg -1.02 | pos>neg 0.911
+    SVM epoch 20/30 loss 0.0973 | margin pos -0.20 neg -1.02 | pos>neg 0.907
+    SVM epoch 25/30 loss 0.0972 | margin pos -0.20 neg -1.01 | pos>neg 0.906
+    SVM epoch 30/30 loss 0.0974 | margin pos -0.20 neg -1.01 | pos>neg 0.906
+=== GD4: hoi quy bbox (ridge) ===
+    bbox-reg lop 0: n=28271  R2=0.570
+    bbox-reg lop 1: n=14034  R2=0.659
+    bbox-reg lop 2: n=676  R2=0.689
+SVM: W(3, 4096)  bbox-reg: co
+=== Danh gia tren val ===
+  eval 25/155  2.77 s/anh  con 6.0 phut
+  eval 50/155  2.68 s/anh  con 4.7 phut
+  eval 75/155  2.95 s/anh  con 3.9 phut
+  eval 100/155  3.21 s/anh  con 2.9 phut
+  eval 125/155  3.35 s/anh  con 1.7 phut
+  eval 150/155  3.06 s/anh  con 0.3 phut
+  eval 155/155  3.00 s/anh  con 0.0 phut
+
+mAP@0.5 = 0.0406   (3.00 s/anh)
+  AP person     0.0394
+  AP motorbike  0.0711
+  AP bicycle    0.0112
+luu vao runs/v2_rcnn_3c_all
+
+===== 2026-12-11 18:16:43  4 R-CNN 3 lop -> test
+[alexnet] train 700 anh, 6723 proposal/anh
+gan nhan proposal...
+  237843 proposal foreground (IoU>=0.5), 3954445 background (IoU<0.3)
+nap CNN da tinh chinh tu runs/v2_rcnn_3c_all/finetuned.pt
+SVM: W(3, 4096)  bbox-reg: co
+=== Danh gia tren test ===
+  eval 25/320  4.34 s/anh  con 21.4 phut
+  eval 50/320  3.99 s/anh  con 18.0 phut
+  eval 75/320  3.78 s/anh  con 15.4 phut
+  eval 100/320  3.64 s/anh  con 13.3 phut
+  eval 125/320  3.41 s/anh  con 11.1 phut
+  eval 150/320  3.23 s/anh  con 9.1 phut
+  eval 175/320  3.09 s/anh  con 7.5 phut
+  eval 200/320  2.97 s/anh  con 5.9 phut
+  eval 225/320  2.86 s/anh  con 4.5 phut
+  eval 250/320  2.79 s/anh  con 3.3 phut
+  eval 275/320  2.74 s/anh  con 2.1 phut
+  eval 300/320  2.70 s/anh  con 0.9 phut
+  eval 320/320  2.70 s/anh  con 0.0 phut
+
+mAP@0.5 = 0.1056   (2.70 s/anh)
+  AP person     0.0807
+  AP motorbike  0.1420
+  AP bicycle    0.0940
+luu vao runs/v2_rcnn_3c_all
+
+===== 2026-12-11 18:31:17  5 YOLOv8m @960 val, nms 0.4
+[yolov8m] 3 lop: ['person', 'motorbike', 'bicycle']
+  anh xa COCO -> dataset: {0: 0, 3: 1, 1: 2}
+  155 anh tu proposals_val_meta.json
+  100/155  50 ms/anh
+  155/155  46 ms/anh
+
+mAP@0.5 = 0.6308   (46 ms/anh)
+  AP person     0.7916
+  AP motorbike  0.6075
+  AP bicycle    0.4933
+luu vao /home/minh/Documents/Study/Học sâu và ứng dụng/Project/rcnn-soict/runs/v2_yolo_3c_960_nms0.4
+
+===== 2026-12-11 18:31:27  5 YOLOv8m @960 val, nms 0.5
+[yolov8m] 3 lop: ['person', 'motorbike', 'bicycle']
+  anh xa COCO -> dataset: {0: 0, 3: 1, 1: 2}
+  155 anh tu proposals_val_meta.json
+  100/155  51 ms/anh
+  155/155  46 ms/anh
+
+mAP@0.5 = 0.6318   (46 ms/anh)
+  AP person     0.7833
+  AP motorbike  0.6181
+  AP bicycle    0.4940
+luu vao /home/minh/Documents/Study/Học sâu và ứng dụng/Project/rcnn-soict/runs/v2_yolo_3c_960_nms0.5
+
+===== 2026-12-11 18:31:36  5 YOLOv8m @960 val, nms 0.7
+[yolov8m] 3 lop: ['person', 'motorbike', 'bicycle']
+  anh xa COCO -> dataset: {0: 0, 3: 1, 1: 2}
+  155 anh tu proposals_val_meta.json
+  100/155  50 ms/anh
+  155/155  46 ms/anh
+
+mAP@0.5 = 0.6029   (46 ms/anh)
+  AP person     0.7312
+  AP motorbike  0.5836
+  AP bicycle    0.4939
+luu vao /home/minh/Documents/Study/Học sâu và ứng dụng/Project/rcnn-soict/runs/v2_yolo_3c_960_nms0.7
+
+===== 2026-12-11 18:31:45  5 chon nguong tot nhat tren val roi cham test
+[yolov8m] 3 lop: ['person', 'motorbike', 'bicycle']
+  anh xa COCO -> dataset: {0: 0, 3: 1, 1: 2}
+  320 anh tu proposals_test_meta.json
+  100/320  50 ms/anh
+  200/320  44 ms/anh
+  300/320  42 ms/anh
+  320/320  41 ms/anh
+
+mAP@0.5 = 0.6813   (41 ms/anh)
+  AP person     0.8235
+  AP motorbike  0.7427
+  AP bicycle    0.4777
+luu vao /home/minh/Documents/Study/Học sâu và ứng dụng/Project/rcnn-soict/runs/v2_yolo_3c_960_best
+  nms 0.4: val mAP 0.6308
+  nms 0.5: val mAP 0.6318
+  nms 0.7: val mAP 0.6029
+-> chon nms 0.5
+
+===== 2026-12-11 18:32:01  XONG (0 buoc that bai)
+
+=== dv2_3c_all / test (320 anh), IoU 0.5
+run                                person  motorbike    bicycle        mAP
+v2_yolo_3c_960_best                0.8235     0.7427     0.4777     0.6813
+v2_yolo_v8m_3c_960                 0.7850     0.7116     0.4720     0.6562
+v2_ft_3c_all_veh                   0.7580     0.7732     0.2246     0.5853
+v2_ft_3c_all_person                0.7660     0.7521     0.1756     0.5646
+v2_scratch_3c_all                  0.6903     0.7191     0.2784     0.5626
+v2_yolo_v8m_3c_640                 0.7064     0.5620     0.2162     0.4949
+v2_scratch_3c_a                    0.6950     0.7266     0.0243     0.4820
+v2_fast_3c_all                     0.3074     0.4246     0.0469     0.2596
+v2_rcnn_3c_all                     0.0807     0.1420     0.0940     0.1056
+
+=== dv2_3c_all / test (320 anh), IoU 0.75
+run                                person  motorbike    bicycle        mAP
+v2_yolo_v8m_3c_960                 0.6330     0.5193     0.4034     0.5186
+v2_yolo_3c_960_best                0.6226     0.4954     0.3962     0.5047
+v2_yolo_v8m_3c_640                 0.4803     0.3191     0.1819     0.3271
+v2_ft_3c_all_veh                   0.2858     0.3172     0.0553     0.2194
+v2_ft_3c_all_person                0.3272     0.2681     0.0371     0.2108
+v2_scratch_3c_all                  0.2403     0.2599     0.0606     0.1869
+v2_scratch_3c_a                    0.2223     0.2762     0.0025     0.1670
+v2_fast_3c_all                     0.0301     0.0441     0.0102     0.0282
+v2_rcnn_3c_all                     0.0166     0.0401     0.0212     0.0260
+(bo qua 9 run thuoc dataset khac: v2_fast_3c_all, v2_ft_3c_all_person, v2_ft_3c_all_veh, v2_rcnn_3c_all, v2_scratch_3c_a, v2_scratch_3c_all, v2_yolo_3c_960_best, v2_yolo_v8m_3c_640, v2_yolo_v8m_3c_960)
+khong co runs/v2_*3c*/dets_test.npz

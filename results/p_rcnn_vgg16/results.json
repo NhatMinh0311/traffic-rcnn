@@ -1,0 +1,67 @@
+{
+ "config": {
+  "arch": "vgg16",
+  "stage": "svm",
+  "train_imgs": 0,
+  "eval_imgs": 100,
+  "eval_split": "val",
+  "epochs": 8,
+  "iters_per_epoch": 400,
+  "batch": 128,
+  "imgs_per_batch": 8,
+  "micro_batch": 16,
+  "lr": 0.001,
+  "fg_thr": 0.5,
+  "pad": 16,
+  "neg_per_img": 200,
+  "reg_per_img": 64,
+  "svm_bg_thr": 0.3,
+  "reg_fg_thr": 0.6,
+  "svm_C": 0.001,
+  "svm_epochs": 30,
+  "hard_imgs": 200,
+  "ridge_lambda": 1000.0,
+  "no_bbox_reg": false,
+  "score_thr": -1000000000.0,
+  "topk": 200,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5,
+  "extract_bs": 64,
+  "workers": 6,
+  "amp": true,
+  "seed": 0,
+  "out": "runs/p_rcnn_vgg16",
+  "data": "data_person",
+  "hard_per_img": 0,
+  "img_w": 1280,
+  "img_h": 720
+ },
+ "extract_sec": 1075.6095621585846,
+ "svm_sec": 5509.995558261871,
+ "n_pos": 23056,
+ "n_neg": 309066,
+ "eval_val": {
+  "mAP": 0.08128513500432522,
+  "AP": {
+   "person": 0.08128513500432522
+  },
+  "sec_per_img": 32.39366028785705,
+  "n_imgs": 100,
+  "mean_props": 9488.99,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ },
+ "eval_test": {
+  "mAP": 0.09737650403704456,
+  "AP": {
+   "person": 0.09737650403704456
+  },
+  "sec_per_img": 30.756269216537476,
+  "n_imgs": 100,
+  "mean_props": 9447.55,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ }
+}

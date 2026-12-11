@@ -1,0 +1,134 @@
+{
+ "config": {
+  "arch": "alexnet",
+  "stage": "all",
+  "train_imgs": 0,
+  "eval_imgs": 0,
+  "eval_split": "val",
+  "epochs": 8,
+  "iters_per_epoch": 400,
+  "batch": 128,
+  "imgs_per_batch": 8,
+  "micro_batch": 0,
+  "lr": 0.001,
+  "fg_thr": 0.5,
+  "pad": 16,
+  "neg_per_img": 200,
+  "reg_per_img": 64,
+  "svm_bg_thr": 0.3,
+  "reg_fg_thr": 0.6,
+  "svm_C": 0.001,
+  "svm_epochs": 30,
+  "hard_imgs": 200,
+  "ridge_lambda": 1000.0,
+  "no_bbox_reg": false,
+  "score_thr": -1000000000.0,
+  "topk": 200,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5,
+  "extract_bs": 256,
+  "workers": 6,
+  "amp": true,
+  "seed": 0,
+  "out": "runs/hust_scratch_rcnn_veh",
+  "data": "data_hust_veh_ft",
+  "score_by": "svm",
+  "neg_max_ioa": 1.0,
+  "hard_per_img": 0,
+  "img_w": 1280,
+  "img_h": 720
+ },
+ "finetune_hist": [
+  {
+   "epoch": 1,
+   "loss": 0.1664778469875455,
+   "acc": 0.9325390625,
+   "lr": 0.001,
+   "sec": 40.4228937625885
+  },
+  {
+   "epoch": 2,
+   "loss": 0.1049947588192299,
+   "acc": 0.95822265625,
+   "lr": 0.001,
+   "sec": 39.669864892959595
+  },
+  {
+   "epoch": 3,
+   "loss": 0.09268042109441012,
+   "acc": 0.963046875,
+   "lr": 0.001,
+   "sec": 39.72049641609192
+  },
+  {
+   "epoch": 4,
+   "loss": 0.08881299296859652,
+   "acc": 0.964765625,
+   "lr": 0.001,
+   "sec": 39.777671813964844
+  },
+  {
+   "epoch": 5,
+   "loss": 0.07857683624606579,
+   "acc": 0.968828125,
+   "lr": 0.0001,
+   "sec": 39.77244281768799
+  },
+  {
+   "epoch": 6,
+   "loss": 0.0802219581999816,
+   "acc": 0.96810546875,
+   "lr": 0.0001,
+   "sec": 39.73330855369568
+  },
+  {
+   "epoch": 7,
+   "loss": 0.07549973257118836,
+   "acc": 0.96974609375,
+   "lr": 1e-05,
+   "sec": 39.78538990020752
+  },
+  {
+   "epoch": 8,
+   "loss": 0.07344708370510489,
+   "acc": 0.97095703125,
+   "lr": 1e-05,
+   "sec": 39.80745553970337
+  }
+ ],
+ "finetune_sec": 318.7159414291382,
+ "extract_sec": 50.05562138557434,
+ "svm_sec": 445.88894271850586,
+ "n_pos": 6024,
+ "n_neg": 297815,
+ "eval_val": {
+  "mAP": 0.08991665632488353,
+  "AP": {
+   "motorbike": 0.08991665632488353,
+   "car": NaN,
+   "bus": NaN,
+   "truck": NaN
+  },
+  "sec_per_img": 2.1684036647572236,
+  "n_imgs": 85,
+  "mean_props": 5774.6,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ },
+ "eval_test": {
+  "mAP": 0.13240297967370537,
+  "AP": {
+   "motorbike": 0.13240297967370537,
+   "car": NaN,
+   "bus": NaN,
+   "truck": NaN
+  },
+  "sec_per_img": 2.218888254960378,
+  "n_imgs": 120,
+  "mean_props": 5824.775,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ }
+}

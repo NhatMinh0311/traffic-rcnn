@@ -1,0 +1,23 @@
+{
+ "config": {
+  "arch": "yolov8m",
+  "data": "dv2_3c_all",
+  "imgsz": 960,
+  "conf": 0.001,
+  "nms_iou": 0.5,
+  "zero_shot_coco": true
+ },
+ "eval_val": {
+  "mAP": 0.6318134049724798,
+  "AP": {
+   "person": 0.7832945886564149,
+   "motorbike": 0.6181005673998183,
+   "bicycle": 0.49404505886120637
+  },
+  "sec_per_img": 0.045964325627973,
+  "n_imgs": 155,
+  "needs_selective_search": false,
+  "iou_thr": 0.5,
+  "score_thr": 0.001
+ }
+}

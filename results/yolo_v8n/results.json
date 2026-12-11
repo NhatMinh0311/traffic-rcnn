@@ -1,0 +1,37 @@
+{
+ "config": {
+  "arch": "yolov8n",
+  "data": "data",
+  "imgsz": 640,
+  "conf": 0.001,
+  "zero_shot_coco": true
+ },
+ "eval_val": {
+  "mAP": 0.46866342619942836,
+  "AP": {
+   "motorbike": 0.29976307358905174,
+   "car": 0.8177076151320096,
+   "bus": 0.35313714067788926,
+   "truck": 0.4040458753987627
+  },
+  "sec_per_img": 0.0152829376856486,
+  "n_imgs": 300,
+  "needs_selective_search": false,
+  "iou_thr": 0.5,
+  "score_thr": 0.001
+ },
+ "eval_test": {
+  "mAP": 0.33918829188007105,
+  "AP": {
+   "motorbike": 0.04091992715648152,
+   "car": 0.5831840534385145,
+   "bus": 0.3437822844872772,
+   "truck": 0.388866902438011
+  },
+  "sec_per_img": 0.00812032699584961,
+  "n_imgs": 500,
+  "needs_selective_search": false,
+  "iou_thr": 0.5,
+  "score_thr": 0.001
+ }
+}

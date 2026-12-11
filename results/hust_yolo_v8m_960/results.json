@@ -1,0 +1,23 @@
+{
+ "config": {
+  "arch": "yolov8m",
+  "data": "data_hust_veh",
+  "imgsz": 960,
+  "conf": 0.001,
+  "zero_shot_coco": true
+ },
+ "eval_test": {
+  "mAP": 0.6994583159436489,
+  "AP": {
+   "motorbike": 0.6994583159436489,
+   "car": NaN,
+   "bus": NaN,
+   "truck": NaN
+  },
+  "sec_per_img": 0.039465415912823085,
+  "n_imgs": 685,
+  "needs_selective_search": false,
+  "iou_thr": 0.5,
+  "score_thr": 0.001
+ }
+}

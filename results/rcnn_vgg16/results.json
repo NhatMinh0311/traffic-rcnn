@@ -1,0 +1,118 @@
+{
+ "config": {
+  "arch": "vgg16",
+  "stage": "all",
+  "train_imgs": 0,
+  "eval_imgs": 60,
+  "eval_split": "val",
+  "epochs": 6,
+  "iters_per_epoch": 300,
+  "batch": 128,
+  "imgs_per_batch": 8,
+  "micro_batch": 16,
+  "lr": 0.001,
+  "fg_thr": 0.5,
+  "pad": 16,
+  "neg_per_img": 200,
+  "reg_per_img": 64,
+  "svm_bg_thr": 0.3,
+  "reg_fg_thr": 0.6,
+  "svm_C": 0.001,
+  "svm_epochs": 20,
+  "hard_imgs": 25,
+  "ridge_lambda": 1000.0,
+  "no_bbox_reg": false,
+  "score_thr": -1000000000.0,
+  "topk": 200,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5,
+  "extract_bs": 64,
+  "workers": 6,
+  "amp": true,
+  "seed": 0,
+  "out": "",
+  "data": "",
+  "img_w": 1280,
+  "img_h": 720
+ },
+ "finetune_hist": [
+  {
+   "epoch": 1,
+   "loss": 0.2965761241472016,
+   "acc": 0.8974739583333333,
+   "lr": 0.001,
+   "sec": 467.83386397361755
+  },
+  {
+   "epoch": 2,
+   "loss": 0.16141000645235182,
+   "acc": 0.9445052083333333,
+   "lr": 0.001,
+   "sec": 466.8425350189209
+  },
+  {
+   "epoch": 3,
+   "loss": 0.13925555504237613,
+   "acc": 0.9534114583333333,
+   "lr": 0.001,
+   "sec": 466.6007447242737
+  },
+  {
+   "epoch": 4,
+   "loss": 0.11442610847453276,
+   "acc": 0.9618229166666666,
+   "lr": 0.0001,
+   "sec": 466.4166269302368
+  },
+  {
+   "epoch": 5,
+   "loss": 0.10221889564146598,
+   "acc": 0.9659895833333333,
+   "lr": 1e-05,
+   "sec": 466.52664375305176
+  },
+  {
+   "epoch": 6,
+   "loss": 0.09951833824006219,
+   "acc": 0.968359375,
+   "lr": 1e-05,
+   "sec": 466.591748714447
+  }
+ ],
+ "finetune_sec": 2800.854390144348,
+ "extract_sec": 1019.1319830417633,
+ "svm_sec": 868.4230334758759,
+ "n_pos": 16547,
+ "n_neg": 260443,
+ "eval_val": {
+  "mAP": 0.47138196453749737,
+  "AP": {
+   "motorbike": 0.33151189369191547,
+   "car": 0.6460196725235883,
+   "bus": 0.6291035169423367,
+   "truck": 0.27889277499214915
+  },
+  "sec_per_img": 37.628996058305106,
+  "n_imgs": 60,
+  "mean_props": 11589.566666666668,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ },
+ "eval_test": {
+  "mAP": 0.6139020253540228,
+  "AP": {
+   "motorbike": 0.6389141541757473,
+   "car": 0.5759506761141469,
+   "bus": 0.6468050425966239,
+   "truck": 0.5939382285295732
+  },
+  "sec_per_img": null,
+  "n_imgs": 100,
+  "mean_props": 11940.38,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5,
+  "sec_per_img_invalid": "dong ho he thong nhay lui giua l\u00fac chay"
+ }
+}

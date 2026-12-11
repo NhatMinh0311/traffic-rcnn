@@ -1,0 +1,128 @@
+{
+ "config": {
+  "arch": "alexnet",
+  "stage": "all",
+  "train_imgs": 0,
+  "eval_imgs": 0,
+  "eval_split": "val",
+  "epochs": 8,
+  "iters_per_epoch": 400,
+  "batch": 128,
+  "imgs_per_batch": 8,
+  "micro_batch": 0,
+  "lr": 0.001,
+  "fg_thr": 0.5,
+  "pad": 16,
+  "neg_per_img": 200,
+  "reg_per_img": 64,
+  "svm_bg_thr": 0.3,
+  "reg_fg_thr": 0.6,
+  "svm_C": 0.001,
+  "svm_epochs": 30,
+  "hard_imgs": 200,
+  "ridge_lambda": 1000.0,
+  "no_bbox_reg": false,
+  "score_thr": -1000000000.0,
+  "topk": 200,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5,
+  "extract_bs": 256,
+  "workers": 6,
+  "amp": true,
+  "seed": 0,
+  "out": "runs/hust_scratch_rcnn_person",
+  "data": "data_hust_person_ft",
+  "score_by": "svm",
+  "neg_max_ioa": 1.0,
+  "hard_per_img": 0,
+  "img_w": 1280,
+  "img_h": 720
+ },
+ "finetune_hist": [
+  {
+   "epoch": 1,
+   "loss": 0.1661474857572466,
+   "acc": 0.93236328125,
+   "lr": 0.001,
+   "sec": 40.56024169921875
+  },
+  {
+   "epoch": 2,
+   "loss": 0.11919944247230888,
+   "acc": 0.953359375,
+   "lr": 0.001,
+   "sec": 39.756152629852295
+  },
+  {
+   "epoch": 3,
+   "loss": 0.10585434945300222,
+   "acc": 0.95771484375,
+   "lr": 0.001,
+   "sec": 39.75345230102539
+  },
+  {
+   "epoch": 4,
+   "loss": 0.10035520306788386,
+   "acc": 0.96017578125,
+   "lr": 0.001,
+   "sec": 39.830242395401
+  },
+  {
+   "epoch": 5,
+   "loss": 0.09244107846170664,
+   "acc": 0.96369140625,
+   "lr": 0.0001,
+   "sec": 39.83488607406616
+  },
+  {
+   "epoch": 6,
+   "loss": 0.08974798346403987,
+   "acc": 0.965390625,
+   "lr": 0.0001,
+   "sec": 39.78110980987549
+  },
+  {
+   "epoch": 7,
+   "loss": 0.08770290614338591,
+   "acc": 0.96515625,
+   "lr": 1e-05,
+   "sec": 39.80130743980408
+  },
+  {
+   "epoch": 8,
+   "loss": 0.08358402585610747,
+   "acc": 0.96755859375,
+   "lr": 1e-05,
+   "sec": 39.8541579246521
+  }
+ ],
+ "finetune_sec": 319.19521498680115,
+ "extract_sec": 54.622852087020874,
+ "svm_sec": 533.3266885280609,
+ "n_pos": 12030,
+ "n_neg": 228630,
+ "eval_val": {
+  "mAP": 0.0650210518811691,
+  "AP": {
+   "person": 0.0650210518811691
+  },
+  "sec_per_img": 2.191626122418572,
+  "n_imgs": 85,
+  "mean_props": 5774.6,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ },
+ "eval_test": {
+  "mAP": 0.06558794049859666,
+  "AP": {
+   "person": 0.06558794049859666
+  },
+  "sec_per_img": 2.2097102204958596,
+  "n_imgs": 120,
+  "mean_props": 5824.775,
+  "score_thr": -1000000000.0,
+  "nms_thr": 0.3,
+  "iou_thr": 0.5
+ }
+}
